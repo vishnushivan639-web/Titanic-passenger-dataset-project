@@ -1,1 +1,1 @@
-https://vishnushivan639-web.github.io/Titanic-passenger-dataset-project/titanic_python_project.ipynb
+https://docs.google.com/document/d/18PMhyq2sBLXrIpiYMAYq92EWmcV89f6U/edit?usp=sharing&ouid=112629581540776889351&rtpof=true&sd=true
